@@ -1,0 +1,11 @@
+{
+  "name": "carrinho-compras",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "jest",
+    "coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}

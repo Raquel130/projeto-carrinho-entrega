@@ -1,0 +1,17 @@
+
+RELATÓRIO DE TESTES - CARRINHO DE COMPRAS
+
+Testes realizados:
+1. Adição de item.
+2. Atualização de quantidade.
+3. Remoção de item.
+4. Cálculo do valor total.
+5. Aplicação de desconto.
+6. Busca de item.
+
+Para gerar a cobertura:
+npm install --save-dev jest
+npx jest --coverage
+
+O arquivo solicitado pelo professor será gerado em:
+coverage/lcov-report/index.html

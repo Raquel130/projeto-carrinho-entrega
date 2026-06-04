@@ -1,0 +1,11 @@
+
+1. Abra a pasta no VS Code.
+2. Execute:
+
+npm install --save-dev jest
+npx jest --coverage
+
+3. Envie:
+- Pasta do projeto
+- RELATORIO_TESTES.txt (ou converta para PDF)
+- coverage/lcov-report/index.html
